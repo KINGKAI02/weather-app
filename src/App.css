@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f0f0;
+  color: #000;
+}
+
+.app {
+  text-align: center;
+  padding: 20px;
+}
+
+.dark {
+  background: #1e1e2f;
+  color: white;
+}
+
+.input-container {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  font-size: 16px;
+  width: 200px;
+  margin-right: 10px;
+  border-radius: 4px;
+  border: none;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #4e8cff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.toggle-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: transparent;
+  border: 2px solid #4e8cff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  color: inherit;
+  cursor: pointer;
+}
+
+.weather-card {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #2c2c44;
+  color: white;
+  border-radius: 10px;
+  display: inline-block;
+  min-width: 250px;
+}
+
+.forecast-container {
+  margin-top: 30px;
+}
+
+.forecast-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.forecast-card {
+  background-color: #4e4e6a;
+  padding: 10px;
+  border-radius: 8px;
+  color: white;
+  width: 150px;
+}
